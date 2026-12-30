@@ -1,0 +1,10 @@
+aef7f508f4bfcbe197f438efcb03b4ad3045e5aad017e70869df8ff9380a5802 *RPMS/x86_64/alt-bison-2.7.1-1.el8.x86_64.rpm
+99e9b7400c6a25a76bc3208adf7c18b4207b8bd7c51b30a0f5f8e95a39a28255 *RPMS/x86_64/alt-bison-debuginfo-2.7.1-1.el8.x86_64.rpm
+1bf43e93928bcb4323e2f4e423ce2df6f37de78dee7b187e8fb543fcd22f0ddd *RPMS/x86_64/alt-bison-debugsource-2.7.1-1.el8.x86_64.rpm
+8d3c7fc3910ea456b8a45307f6473189fad3dc92bda61863ae60632271a21433 *RPMS/x86_64/alt-bison-devel-2.7.1-1.el8.x86_64.rpm
+4b7ce2a0157a85677ccfd66612f8de0094bf044cb7715dfdbd8d5eb95d9daf97 *RPMS/x86_64/alt-bison-runtime-2.7.1-1.el8.x86_64.rpm
+860f9299eed5c8031686b1c8fb2a9e3edc06c599714f3b84a64014bf6184addb *SOURCES/bison-2.7-unused-opts.patch
+08e2296b024bab8ea36f3bb3b91d071165b22afda39a17ffc8ff53ade2883431 *SOURCES/bison-2.7.1.tar.gz
+dc63474e42615689dcb02a767e41998311e6a99b4cd4905a45cca5c8337804c2 *SOURCES/glibc-temp-workaround.patch
+1989d1c79f7c31e940ff650eb03a235904830d5c5f52cf0cc67bddc8176850ac *SPECS/bison.spec
+a9de4835ae52b737fd72a42750e7ecf4e44278c4341923a83ffbb87c74ea7a73 *SRPMS/alt-bison-2.7.1-1.el8.src.rpm
