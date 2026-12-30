@@ -39,14 +39,21 @@ As Bison 3.x is commonly provided by newer Linux distributions, obtaining Bison 
 
 This repository makes the original CloudLinux Bison 2.7 RPM packages available for EL8 environments.
 
-## 4. Package Integrity
+## 4. Installation and Compatibility
+
+The `alt-bison` package provides parser generator functionality equivalent to standard Bison 2.7.1.
+
+- The Bison executable is installed at `/usr/bin/bison`, the same path used by the standard `bison` package.
+- `alt-bison` cannot coexist with the standard `bison` package because their installed file paths overlap.
+
+## 5. Package Integrity
 
 - Original RPM packages distributed by CloudLinux.
 - No modifications have been made to the original RPM files.
 - No source code or packaging changes have been introduced.
 - This repository is an unofficial mirror and is not affiliated with or endorsed by CloudLinux.
 
-## 5. License
+## 6. License
 
 Bison is free software distributed under the GNU General Public License, version 3 or later (GPLv3+).
 
@@ -54,7 +61,7 @@ The original RPM packages are redistributed without modification and remain subj
 
 Please refer to the original package metadata and accompanying license information for details.
 
-## 6. References
+## 7. References
 
 - [CloudLinux 8.9 updates-testing Repository](https://archive.repo.cloudlinux.com/cloudlinux/8.9/updates-testing/)
 - [PHP 5 Documentation – Installation on Unix Systems](https://php-legacy-docs.zend.com/manual/php5/en/install.unix)
